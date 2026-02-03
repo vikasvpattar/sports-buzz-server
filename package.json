@@ -1,0 +1,31 @@
+{
+  "name": "websocket-server",
+  "version": "1.0.0",
+  "description": "Live websocket server for testing and prototyping",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "websocket",
+    "server",
+    "live",
+    "testing",
+    "prototyping"
+  ],
+  "author": "Vikas V Pattar <vikasvpattar18@gmail.com>",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pnpm": "^10.28.2",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "@types/ws": "^8.18.1"
+  }
+}
